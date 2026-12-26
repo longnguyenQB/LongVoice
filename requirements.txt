@@ -1,0 +1,3 @@
+# Bootstrap only. LongVoice installs speech dependencies in its own Python 3.11
+# environments from requirements/*.txt; do not install CUDA on the Zenbook.
+uv==0.14.0

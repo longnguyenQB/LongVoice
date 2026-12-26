@@ -1,0 +1,4 @@
+# Installed separately by lv/runtime.py with the CPU or CUDA 12.8 wheel index.
+# Do not add an index URL here: ordinary packages come from PyPI afterward.
+torch==2.8.0
+torchaudio==2.8.0

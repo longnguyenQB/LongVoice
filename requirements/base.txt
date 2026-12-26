@@ -1,0 +1,5 @@
+# Shared speech runtime: ONNX FP32 on Zenbook, also used by PyTorch backends.
+vieneu==3.9.1
+imageio-ffmpeg==0.6.0
+numpy>=1.26,<3
+onnxruntime==1.32.0

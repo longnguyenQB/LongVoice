@@ -1,0 +1,4 @@
+# Extra dependencies for the merged CPU model and the CUDA inference runtime.
+transformers==4.57.6
+safetensors>=0.4
+huggingface-hub<1
